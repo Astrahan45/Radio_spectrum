@@ -1,0 +1,48 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Generated datasets
+data/*.npy
+data/*.npz
+data/*.csv
+
+# Generated models
+models/*.pth
+models/*.pt
+models/*.onnx
+
+# Generated results
+results/*.png
+results/*.jpg
+results/*.jpeg
+results/*.pdf
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
