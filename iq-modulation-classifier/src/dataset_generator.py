@@ -1,7 +1,7 @@
 import numpy as np
 from pathlib import Path
 
-from signal_generator import generate_psk
+from .signal_generator import generate_psk
 
 MODULATION_LABELS = {"BPSK":0,
                      "QPSK":1,
